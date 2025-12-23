@@ -13,5 +13,5 @@ I'm an AI & Robotics student based in Amman, Jordan. I love building intelligent
 - **KAN Implementation:** Exploring Kolmogorov-Arnold Networks as an alternative to MLPs.
 
 ## 📫 Connect with Me
-- [LinkedIn](رابط حسابك اللينكد ان هنا)
+- LinkedIn:https://www.linkedin.com/in/ghayth-saleem-0032892ba?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app
 - Email: ghayth1216@gmail.com
