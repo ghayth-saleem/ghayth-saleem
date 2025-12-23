@@ -1,16 +1,17 @@
-## Hi there 👋
+# Hi there, I'm Ghayth! 👋
 
-<!--
-**ghayth-saleem/ghayth-saleem** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm an AI & Robotics student based in Amman, Jordan. I love building intelligent systems that interact with the real world.
 
-Here are some ideas to get you started:
+## 🛠️ Tech Stack
+- **Languages:** Python, C++, Java
+- **AI/ML:** PyTorch/TensorFlow (Learning), Scikit-learn, Pandas, NumPy
+- **Specialties:** NLP (BERT), KAN Architectures, Text-to-Speech (TTS)
+- **Robotics:** Arduino, LEGO Spike Prime, Circuit Analysis
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🔭 Current Projects
+- **Text-to-Speech (TTS) System:** Developing a model to synthesize natural-sounding speech from text.
+- **KAN Implementation:** Exploring Kolmogorov-Arnold Networks as an alternative to MLPs.
+
+## 📫 Connect with Me
+- [LinkedIn](رابط حسابك اللينكد ان هنا)
+- Email: ghayth1216@gmail.com
